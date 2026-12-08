@@ -2,13 +2,13 @@
 
 [![CurseForge](https://img.shields.io/curseforge/dt/1759206?logo=curseforge&label=CurseForge)](https://www.curseforge.com/minecraft/mc-mods/minecraftcentral-commands)
 
-MinecraftCentral Commands is a Fabric client-only mod for Minecraft 26.2+ that improves in-chat command completion on MinecraftCentral by adding local client-side suggestions for MinecraftCentral-specific commands and subcommands. The completion engine is published separately as the `CommandKit` Fabric library mod, so other client mods can register their own definitions.
+MinecraftCentral Commands is a Fabric client-only mod for Minecraft 26.4 that improves in-chat command completion on MinecraftCentral by adding local client-side suggestions for MinecraftCentral-specific commands and subcommands. The completion engine is published separately as the `CommandKit` Fabric library mod, so other client mods can register their own definitions.
 
 The mod does not modify the server, does not require any server-side plugin or custom protocol, and does not execute commands automatically. It only enhances the client-side command suggestion pipeline so that the player gets better tab-completion while still sending normal Minecraft commands to MinecraftCentral.
 
 ## Features
 
-- Client-only implementation for Fabric 26.2+
+- Client-only implementation for Fabric 26.4
 - MinecraftCentral-only suggestion layer
 - Supports command families such as `/friend`, `/guild`, `/party`, `/msg`, `/lang`, `/tpa`, and other command trees defined locally
 - Supports nested subcommands and argument-aware completion
